@@ -1,15 +1,65 @@
 # Laboratory Report for Lab 10 of BAE305 Spring 2024
-# Lab 10-
+# Lab 10-Python and AI: Surrender your Data to out future AI Helpers
 * By: Kynady Thomas and Natalie Cupples
 * Date Submitted: April th, 2025
 
-# Summary
+# Summary DONE
+In this lab, we used AI to create various Python functions to search for a water quality database. Our goal was to use AI to develop user-friendly code to efficiently locate specific information within an unorganized database, organize the data, and display the results.
 
-# Materials
+# Materials DONE 
+* A Computer (must have internet access)
+* A python compiler and IDE (Anaconda Cloud, Microsoft Copilot
 
-# Assembly/Test Procedures
+# Assembly/Test Procedures DONE
+**Part 1-Map it**
+1. Understand the station database downloaded from USGS.
+   a. Download the file named station.csv from Canvas.
+   b. Open the file in excel to examine the data.
+   c. Take note of the headings and types of information found in the database.
+   d. If using a cloud service, upload the files to the cloud environment.
+2. Use your preferred LLM AI to generate a Python function that accesses the database, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition. 
+3. Use your preferred LLM AI to create a map that pinpoints the location of each station in the database.
+
+**Part 2-What's normal**
+1. Understand the results database downloaded from USGS. 
+   a. Downloaded named narrowresult.csv from Canvas.
+   b. Open the file in excel to examine the data.
+   c. Take note of the headings and types of information found in the database.
+   d. If using a cloud service, upload the files to the cloud environment.
+2. Use your preferred LLM AI to generate a Python function that accesses the databases, filters for a desired water quality characteristic, and plots the results. Each site should be represented as a separate line with a different color, where the Y-axis represents the measured values and the X-axis represents time.
+3. Ask the LLM AI to modify the code such that you can ask for two characteristics at the same time.
+
+**Part 3- Streamlit**
+1. Set up your Streamlit environment.
+   a. Open your GitHub account and make sure to keep the tab open.
+   b. Go to streamlit.io. Look around the website to learn about app generation and deployment framework. 
+   c. Click the Free link in the top right corner of the website to access the sign-in page.
+   d. Sign in with GitHub.
+   e. Authorize Streamlit Community Cloud to access your GitHub account and verify your email account.
+   f. Authorize streamlit's access again and finish setting up your account.
+2. Start creating the app.
+   a. Switch to the tab of your GitHub account and create a new public repository to store your app code.
+   b. In the new repository, add/create a new empty file within the main branch. Name it streamlit_appy.py. Commit the changes.
+   c. In the Streamlit portal, click create app at the top right corner of the website. 
+   d. Select the Deploy a public app from GitHub when asked.
+   e. In the Repository field, select or type the name of the Repository created for your app.
+   f. Choose the main branch and select the file that was just created as the Main file path.
+   g. In the App URL field, you can modify the name URL of your future app. Change it to something easy to remember. 
+   h. Click the Deploy button. You will get a blank page when it finishes creating the app. Make sure that the URL has the correct name.
+3. Edit your app to add the functionalities required.
+   a. Click the edit button (pencil icon) and wait for the GitHub Codespaces environment to be created.
+   b. Ask your preferred LLM AI to help generate the app for Streamlit and copy and paste the result under the streamlit_app.py file. You will be able to run the app as soon as it is saved.
+4. Debug.
+   a. Use the Simple Browser window to test your app. 
+   b. Install the libraries you want to use every time you open this Codespaces environment.
+5. After you have successfully tested your app, add a file named "requirements.txt" to the repository. This file should contain a list of the libraries you need to install. Type each library in a separate line, and commit the file.
 
 # Results
+**Part 1**
+
+
+
+
 
 # Discussion
 
