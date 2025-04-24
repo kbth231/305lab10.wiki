@@ -1,7 +1,7 @@
 # Laboratory Report for Lab 10 of BAE305 Spring 2024
 # Lab 10-Python and AI: Surrender your Data to out future AI Helpers
 * By: Kynady Thomas and Natalie Cupples
-* Date Submitted: April th, 2025
+* Date Submitted: April 23, 2025
 
 # Summary DONE
 In this lab, we used AI to create various Python functions to search for a water quality database. Our goal was to use AI to develop user-friendly code to efficiently locate specific information within an unorganized database, organize the data, and display the results.
@@ -57,9 +57,38 @@ In this lab, we used AI to create various Python functions to search for a water
 # Results
 **Part 1**
 
+**First AI Prompt**
+|Goal|Model|Prompt|
+|----------|----------|----------|
+|Generate a python function that accesses the station.csv database, filters for  the names of water quality measurement sites, and displays the location information for all sites|Microsoft Copilot|Use the attached spreadsheet and generate a Python function that accesses a database called station.csv, filters for the names of water quality measurement sites, and displays the location information for all sites without repetition using the headers from the uploaded file|
 
+**Second AI Prompt**
+|Goal|Model|Prompt|
+|----------|----------|----------|
+|Create an interactive map that displays all of the water quality sites with names of each station|Anaconda Assistant 4.15.0|Create a map that pinpoints the location of every station in the database and install folium|
 
+**Part 2**
 
+**Third AI Prompt**
+|Goal|Model|Prompt|
+|----------|----------|----------|
+|Generate a python function that accesses the station.csv database, filters for the names of water quality measurement sites, and displays the location information for all sites|Anaconda Assistant 4.15.0|Use the attached spreadsheet and generate a Python function that accesses a database called narrowresult.csv, filters for a desired water quality characteristic, and plots the results|
+
+**Fourth AI Prompt**
+|Goal|Model|Prompt|
+|----------|----------|----------|
+|Modify the previous code to show two graphs at once|Anaconda Assistant 4.15.0|Use the code from before and modify it such that you can ask for two characteristics at the same time|
+
+**Part 3**
+
+**Fifth AI Prompt**
+|Goal|Model|Prompt|
+|----------|----------|----------|
+|Develop an app that meets all requirements of the lab|Anaconda Assistant 4.15.0|Generate a Streamlit app that allows the user to upload databases. Once a contaminant has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the contaminant within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown.|
+
+Repositories Created: 
+
+App URL: [Streamlit App](https://friendly-fortnight-695w55xj6vr9cr4pr-8501.app.github.dev/)
 
 # Discussion
 
