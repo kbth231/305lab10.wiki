@@ -3,14 +3,14 @@
 * By: Kynady Thomas and Natalie Cupples
 * Date Submitted: April 23, 2025
 
-# Summary DONE
+# Summary
 In this lab, we used AI to create various Python functions to search for a water quality database. Our goal was to use AI to develop user-friendly code to efficiently locate specific information within an unorganized database, organize the data, and display the results.
 
-# Materials DONE 
+# Materials 
 * A Computer (must have internet access)
 * A python compiler and IDE (Anaconda Cloud, Microsoft Copilot
 
-# Assembly/Test Procedures DONE
+# Assembly/Test Procedure
 **Part 1-Map it**
 1. Understand the station database downloaded from USGS.
    a. Download the file named station.csv from Canvas.
