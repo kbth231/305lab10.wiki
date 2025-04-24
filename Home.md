@@ -97,5 +97,4 @@ The goal of the lab was to learn how to use LLM AI to run various Python functio
 We had no issues completing part 3 of the lab. However, we noticed that the app was not able to be opened on other devices unless it was open on the original device. Now, the app will open on the original device, but it is not launching on any other device. We also were able to change the URL in the app settings, but that change did not transfer to the app's actual URL. 
 
 # Conclusion
-
-
+In this lab, we learned how to use AI tools to help write Python code that works with water quality data. We used different AI models to generate functions that organized the data, made graphs, and created an interactive map. While the AI didn’t always give us perfect code at first, we were able to fix the problems by asking follow-up questions and testing the results. In the end, we built a working Streamlit app that lets users explore water quality data by selecting contaminants, dates, and value ranges. This lab helped us better understand how AI can support coding and data analysis.
