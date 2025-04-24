@@ -87,6 +87,7 @@ In this lab, we used AI to create various Python functions to search for a water
 |Develop an app that meets all requirements of the lab|Anaconda Assistant 4.15.0|Generate a Streamlit app that allows the user to upload databases. Once a contaminant has been selected you should be able to define the range of values and dates that you want to show. After modifying the ranges, update the map showing the location of the stations with the contaminant within that range and measured during the time frame. It should also show you a trend over time of the contaminant in all the stations shown.|
 
 Repositories Created: 
+https://github.com/kbth231/Lab10-appcode.git
 
 App URL: [Streamlit App](https://friendly-fortnight-695w55xj6vr9cr4pr-8501.app.github.dev/)
 
